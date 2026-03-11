@@ -22,6 +22,16 @@
         "type": "dart",
         "program": "${workspaceFolder:APP}/lib/main.dart",
       },
+      {
+        "name": "OTHER",
+        "request": "launch",
+        "type": "dart",
+        "program": "${workspaceFolder:APP}/lib/main.dart",
+        "args": [
+          "",
+          ""
+        ],
+      },
     ]
   }
 }

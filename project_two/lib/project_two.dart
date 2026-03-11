@@ -1,3 +1,3 @@
-import 'package:package/package.dart';
+enum E { a }
 
-class MyClassTwo extends PackageClass {}
+void foo(E e) => foo(.a);
